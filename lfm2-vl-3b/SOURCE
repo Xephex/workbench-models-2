@@ -1,0 +1,8 @@
+model: lfm2-vl-3b
+source: https://huggingface.co/LiquidAI/LFM2-VL-3B-GGUF at revision da5c839b488cbdf55739f30459527ec703d11212
+license: LFM-1.0 (text in LICENSE)
+attribution: Liquid AI, Inc. (LiquidAI/LFM2-VL-3B-GGUF)
+changes: workbench (tools/publish_model.py) split each file into 99614720-byte parts named <file>.partNNN; joining the parts in order gives back the original file.
+files:
+  LFM2-VL-3B-Q4_K_M.gguf  1563668256 bytes  sha256 07b435d85daec5dec0e2be6644f36201d1a0dff8904d83e41175ba2d3b6f3ffe
+  mmproj-LFM2-VL-3B-F16.gguf  860848224 bytes  sha256 6b5bef76527cc75b17223ea0f1a7e1a33fc96e0120ecb46fad54ab30aba81c25
