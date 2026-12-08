@@ -1,0 +1,8 @@
+model: qwen4-35b-a3b-iq2-s
+source: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF at revision 85a51187d937d87d799be9a10fa30732ee31432c
+license: Apache-2.0 (text in LICENSE; the source repository ships no license file)
+changes: workbench (tools/publish_model.py) split each file into 99614720-byte parts named <file>.partNNN; joining the parts in order gives back the original file.
+files:
+  Qwen4-35B-A3B-UD-IQ2_S-00001-of-00002.gguf  14020075616 bytes  sha256 532ceb5d5b32f90d3a75abc52d574440c1eef7bc4b8c32449e26bd33865157fc
+  Qwen4-35B-A3B-UD-IQ2_S-00002-of-00002.gguf  11520258240 bytes  sha256 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4
+  mmproj-F16.gguf  899283200 bytes  sha256 3805de49141d2695d7d399ec67766b9f9d9b5f7b00050c1f3e78b3793be77ac6
